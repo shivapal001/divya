@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Divya ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Happy Birthday in Advance</h1>
+  <h2>Divya ❤️</h2>
+
+  <p class="soft">
+    Shayad hum abhi baat nahi kar pa rahe,  
+    par meri wish aur respect aaj bhi utni hi sacchi hai.
+  </p>
+
+  <p>
+    Ye website kisi expectation ya pressure ke liye nahi,  
+    bas ek chhoti si khushi ke liye hai — sirf tumhare naam.
+  </p>
+
+  <p>
+    Tumhari pasand ka gaana yahin hai,  
+    jab mann ho tab sun lena.
+  </p>
+
+  <audio controls>
+    <source src="zulfein.mp3" type="audio/mpeg">
+  </audio>
+
+  <h3>Countdown to 30 January 🎂</h3>
+  <div id="countdown">Loading...</div>
+
+  <p class="ending">
+    Chahe baat ho ya na ho,  
+    meri dua hamesha tumhare saath rahegi.  
+    <br><br>
+    Happy Birthday in Advance, Divya 💫
+  </p>
+</div>
+
+<script>
+  const birthday = new Date("January 30, 2026 00:00:00").getTime();
+
+  setInterval(() => {
+    const now = new Date().getTime();
+    const diff = birthday - now;
+
+    if (diff <= 0) {
+      document.getElementById("countdown").innerHTML =
+        "🎉 Happy Birthday Divya 🎉";
+      return;
+    }
+
+    const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const m = Math.floor((diff / (1000 * 60)) % 60);
+    const s = Math.floor((diff / 1000) % 60);
+
+    document.getElementById("countdown").innerHTML =
+      `${d} Days ${h} Hours ${m} Minutes ${s} Seconds`;
+  }, 1000);
+</script>
+
+</body>
+</html>
